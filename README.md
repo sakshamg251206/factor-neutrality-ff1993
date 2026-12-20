@@ -3,7 +3,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 ![Python 3.14](https://img.shields.io/badge/python-3.14-blue.svg)
-![Tests](https://img.shields.io/badge/tests-16%20passing-brightgreen.svg)
+[![CI](https://github.com/sakshamg251206/factor-neutrality-ff1993/actions/workflows/ci.yml/badge.svg)](https://github.com/sakshamg251206/factor-neutrality-ff1993/actions/workflows/ci.yml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23144116.svg)](https://doi.org/10.5281/zenodo.23144116)
 **Zenodo DOI:** [10.5281/zenodo.23144116](https://doi.org/10.5281/zenodo.23144116) (v1.0.0) · all versions: [10.5281/zenodo.23144115](https://doi.org/10.5281/zenodo.23144115)
 
